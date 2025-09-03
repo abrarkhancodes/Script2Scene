@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/abrarkhan/Desktop/current projects/script2scene/media/videos/generated_scene/480p15/partial_movie_files/TriangleWithBisectors/1185818338_1566652901_223132457.mp4'
+file 'file:/Users/abrarkhan/Desktop/current projects/script2scene/media/videos/generated_scene/480p15/partial_movie_files/TriangleWithBisectors/624642324_1839128356_90856571.mp4'
+file 'file:/Users/abrarkhan/Desktop/current projects/script2scene/media/videos/generated_scene/480p15/partial_movie_files/TriangleWithBisectors/624642324_3223616285_1029039219.mp4'
+file 'file:/Users/abrarkhan/Desktop/current projects/script2scene/media/videos/generated_scene/480p15/partial_movie_files/TriangleWithBisectors/624642324_1839128356_2196180989.mp4'
+file 'file:/Users/abrarkhan/Desktop/current projects/script2scene/media/videos/generated_scene/480p15/partial_movie_files/TriangleWithBisectors/624642324_2408024828_4243055181.mp4'
